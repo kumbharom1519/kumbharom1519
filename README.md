@@ -1,8 +1,7 @@
-<img width="360" height="360" alt="OK(Latest)" src="https://github.com/user-attachments/assets/64b6992a-7419-4dcf-848c-ecf4de6bd764" />
 <table>
   <tr>
     <td width="220" align="center">
-      <img src="PASTE_YOUR_GIF_URL_HERE" width="200" alt="Om Kumbhar" />
+      <img src="https://github.com/user-attachments/assets/64b6992a-7419-4dcf-848c-ecf4de6bd764" width="200" alt="Om Kumbhar" />
     </td>
     <td>
       <h2>Hi there, I'm Om Kumbhar 👋</h2>
